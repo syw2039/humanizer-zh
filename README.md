@@ -17,22 +17,19 @@
 
 这不是 AI 检测器，也不承诺绕过任何检测系统。它只负责改善表达。
 
-## WorkBuddy 安装
+## 安装
 
-### 使用发布包
+这是一个以 `SKILL.md` 为入口的通用 Agent Skill，不依赖脚本、API、MCP 或环境变量。
 
-1. 下载 `humanizer-zh-v1.0.0-workbuddy.zip`。
-2. 打开 WorkBuddy。
-3. 进入“专家·技能·连接器”。
-4. 选择“技能”。
-5. 点击“添加技能” → “上传技能”。
-6. 上传 ZIP，确认安装。
+下载源码：
 
-ZIP 中的根目录包含 `SKILL.md`，不依赖脚本、API、MCP 或环境变量。
+```bash
+git clone https://github.com/syw2039/humanizer-zh.git
+```
 
-### 从源码安装
+将整个 `humanizer-zh` 目录放入所用 Agent 的 Skills 目录，或通过该工具提供的本地 Skill 导入功能安装。安装后应保持 `SKILL.md` 位于目录根部。
 
-下载或克隆本仓库后，在 WorkBuddy 的“上传技能”页面选择整个仓库文件夹。WorkBuddy 会读取根目录中的 `SKILL.md`。
+也可以在 GitHub 页面点击 **Code → Download ZIP**，解压后安装。不同 Agent 的 Skills 目录和导入方式可能不同，请以对应工具的文档为准。
 
 ## 使用方法
 
@@ -92,14 +89,6 @@ humanizer-zh/
 └── references/
     └── chinese-ai-patterns.md
 ```
-
-## 发布到 GitHub
-
-建议仓库名称使用 `humanizer-zh`，简介可以填写：
-
-> 面向中文内容的去 AI 味 Agent Skill，支持事实保护、个人文风校准和 WorkBuddy 安装。
-
-首次发布时创建 `v1.0.0` Release，并把 `humanizer-zh-v1.0.0-workbuddy.zip` 作为附件上传。
 
 ## License
 
